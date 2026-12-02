@@ -1,2 +1,3 @@
-# podster-e10-public-20261202
-Throwaway test repo for Podster E10. Safe to delete.
+Throwaway test repository for Podster E10, 2026-12-02.
+
+Safe to delete after the run.
